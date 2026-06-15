@@ -1,0 +1,12 @@
+build/
+release/
+.tools/
+references/
+compiled/
+parsed/
+*.gscbin
+*.zip
+.env
+.env.*
+__pycache__/
+*.pyc
